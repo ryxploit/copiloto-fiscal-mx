@@ -7,7 +7,10 @@ Cada tema es un resumen para orientar y detectar si el usuario tiene una obligac
 - Emitir CFDI por cada renta cobrada.
 - Pagos provisionales de ISR; IVA si renta para uso comercial (la casa habitación está exenta de IVA).
 - Puede deducir gastos reales con CFDI (predial, mantenimiento, agua, intereses, seguros, entre otros) o, en lugar de ellos, una **deducción opcional del 35 % de las rentas cobradas, más el predial pagado** (art. 115 LISR, página del SAT, verificado 21-dic-2026). Presenta anual.
-- Si quien paga la renta es una persona moral, normalmente retiene el 10 % de ISR. Dato de fuentes secundarias: confírmalo.
+- **Retención de ISR cuando paga la renta una persona moral** (verificado 21-dic-2026):
+  - **10 %** como pago provisional, sin deducción alguna (art. 116 LISR, último párrafo).
+  - **20 %** solo en un caso especial: inmuebles rentados para anuncios panorámicos o antenas de telefonía, cuando el CFDI se emite por medio de un proveedor de certificación (reglas 2.7.3.2 y 2.7.3.10 de la RMF 2026).
+  - **1.25 %** si el arrendador tributa en RESICO (art. 113-J LISR).
 
 ## Plataformas tecnológicas (apps de transporte, hospedaje, ventas en línea)
 - Las plataformas suelen retener ISR e IVA. Según el monto y las reglas vigentes, la retención puede ser **pago definitivo** o puede elegirse acumular. Confirmar en la LISR y RMF vigentes.
@@ -48,6 +51,6 @@ Cada tema es un resumen para orientar y detectar si el usuario tiene una obligac
 - **Multas:** pueden reducirse si se pagan antes de que el SAT las descubra o dentro de ciertos plazos. Explicar opciones, no decidir.
 - **Créditos fiscales y garantía:** si hay un adeudo determinado, puede pagarse, pedirse pago en parcialidades o garantizarse mientras se impugna.
 - **Medios de defensa:** recurso de revocación (ante el SAT), juicio de nulidad (TFJA) o queja ante **PRODECON** (gratuita). Presentarlos queda fuera del alcance; recomendar PRODECON o abogado y avisar que tienen plazos cortos. Recurso de revocación (art. 121 CFF; ficha del trámite en el Anexo 2 de la RMF 2026, primera modificación DOF 17-jul-2026, verificado 21-dic-2026):
-  - Por regla general, dentro de los **30 días siguientes** a que surta efectos la notificación. Se cuentan días hábiles: el art. 12 del CFF manda contar así los plazos fijados en días. Esto último no lo confirmé en el texto oficial.
+  - Por regla general, dentro de los **30 días siguientes** a que surta efectos la notificación. Se cuentan **días hábiles**: el art. 12 del CFF dice que en los plazos fijados en días no se cuentan sábados, domingos, los días feriados que enumera ni las vacaciones generales de las autoridades fiscales (texto vigente, verificado 21-dic-2026).
   - Se presenta por Buzón Tributario con e.firma.
   - Si es contra el procedimiento de ejecución (remates), el plazo es de **10 días** desde la convocatoria de remate.

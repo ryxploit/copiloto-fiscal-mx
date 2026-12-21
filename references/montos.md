@@ -57,8 +57,9 @@ Estas reglas vienen de la RMF de cada año y pueden cambiar. **Confirmadas solo 
 ## RESICO personas físicas
 | Regla | Dato | Fuente | Estado |
 |---|---|---|---|
-| Límite de ingresos | $3,500,000 anuales (cobrados) | Art. 113-E LISR | Confirmado para 2026 |
-| Cambio 2027 | Hay notas de un posible aumento del límite para 2027 (se menciona $5,000,000); fuentes secundarias contradictorias | Paquete Económico 2027 / DOF | **Por confirmar en DOF** |
+| Límite de ingresos (hasta la reforma) | $3,500,000 anuales | Art. 113-E LISR | Confirmado para 2026 |
+| Límite de ingresos (texto vigente) | $5,000,000 de ingresos del ejercicio anterior; mismo monto para poder regresar a RESICO | Art. 113-E LISR, reforma DOF 13-nov-2026 (verificado 21-dic-2026) | Confirmado en el texto; **fecha de aplicación por confirmar en transitorios** |
+| Retención por personas morales | 1.25 % | Art. 113-J LISR | Confirmado |
 | Tasa ISR | 1 % a 2.5 % sobre ingresos cobrados, según el monto mensual | Art. 113-E LISR | Confirmado (regla de ley) |
 | Pagos | Mensuales, a más tardar el día 17 del mes siguiente | Art. 113-E LISR | Confirmado |
 

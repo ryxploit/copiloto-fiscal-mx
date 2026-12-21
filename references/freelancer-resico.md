@@ -26,7 +26,12 @@ Esto es orientación general. Elegir régimen y calcular impuestos con cifras re
 
 ## 3. RESICO (Régimen Simplificado de Confianza), personas físicas
 Montos y estado de verificación en `montos.md`.
-- **Quién puede:** personas físicas con actividad empresarial, profesional o arrendamiento cuyos ingresos del año no rebasen el límite (2026: $3,500,000). **No pueden** (art. 113-E LISR, página del SAT, verificado 21-dic-2026): socios, accionistas o integrantes de personas morales, o partes relacionadas (art. 90 LISR); residentes en el extranjero con establecimiento permanente en México. La versión de 2021 añadía quienes tengan ingresos sujetos a regímenes fiscales preferentes: confirmar si sigue vigente.
+- **Quién puede:** personas físicas con actividad empresarial, profesional o arrendamiento cuyos ingresos no rebasen el límite ($3,500,000 en 2026; $5,000,000 en el texto vigente, ver abajo). Solo pueden realizar esas actividades.
+- **No pueden** (art. 113-E LISR, texto vigente con última reforma DOF 13-nov-2026, verificado 21-dic-2026):
+  1. Socios, accionistas o integrantes de personas morales, o partes relacionadas (art. 90 LISR).
+  2. Residentes en el extranjero con uno o varios establecimientos permanentes en México.
+  3. Quienes tengan ingresos sujetos a regímenes fiscales preferentes.
+  4. Quienes perciban los ingresos de las fracciones III a VI del art. 94 LISR (ingresos asimilados a salarios, como honorarios asimilados).
 - **ISR:** tasa de 1 % a 2.5 % sobre los ingresos **efectivamente cobrados** del mes, sin deducciones del negocio. Pagos mensuales **a más tardar el día 17** del mes siguiente.
 - **IVA:** RESICO no elimina el IVA. Si sus actividades están gravadas, cobra y declara IVA mensual.
 - **CFDI:** emitir factura por cada cobro; pedir facturas de sus gastos aunque no los deduzca para ISR (sirven para acreditar IVA).
@@ -35,8 +40,10 @@ Montos y estado de verificación en `montos.md`.
 - **Salida del régimen:**
   - Por incumplimiento (art. 113-I LISR, verificado 21-dic-2026): **omitir tres o más pagos mensuales en un año calendario, consecutivos o no**, o **no presentar la declaración anual**. La Suprema Corte resolvió en 2026 que la salida no requiere aviso previo del SAT.
   - Por requisitos (art. 113-E): rebasar el límite de ingresos o caer en un supuesto que lo impide, como volverse socio de una persona moral.
-  - Al salir pasa al régimen general que corresponda (actividad empresarial y profesional, o arrendamiento). **Si puede regresar a RESICO no quedó confirmado:** verifícalo antes de afirmarlo.
-- **Cambio 2027:** hay versiones de que el límite aumenta para 2027. No lo des como hecho sin verlo en el DOF.
+  - Al salir pasa al régimen general que corresponda (actividad empresarial y profesional, o arrendamiento).
+  - **Sí puede regresar:** según el art. 113-E vigente, quien deja RESICO puede volver a partir del ejercicio siguiente si sus ingresos del ejercicio anterior no excedieron de **$5,000,000** y está al corriente con sus obligaciones fiscales.
+- **Límite nuevo:** el texto vigente de la LISR (reforma DOF 13-nov-2026) fija el límite en **$5,000,000** de ingresos del ejercicio anterior. Antes era $3,500,000. No confirmé en los transitorios desde qué fecha aplica (lo más probable es el 1 de enero de 2027): verifícalo antes de decirle a alguien con ingresos entre 3.5 y 5 millones que puede entrar.
+- **Retención:** cuando una persona moral le paga a un contribuyente RESICO, le retiene **1.25 %** de ISR (art. 113-J LISR).
 
 ## 4. Facturas (CFDI) en el portal
 - Emitir, consultar y cancelar en el **portal de factura electrónica** del SAT (login propio; ver `portal-sat.md`).
