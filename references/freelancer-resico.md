@@ -26,16 +26,27 @@ Esto es orientación general. Elegir régimen y calcular impuestos con cifras re
 
 ## 3. RESICO (Régimen Simplificado de Confianza), personas físicas
 Montos y estado de verificación en `montos.md`.
-- **Quién puede:** personas físicas con actividad empresarial, profesional o arrendamiento cuyos ingresos del año no rebasen el límite (2026: $3,500,000). **No pueden:** socios o accionistas de personas morales, residentes en el extranjero con establecimiento permanente, quienes tengan ingresos sujetos a regímenes preferentes, y otros casos del art. 113-E LISR.
+- **Quién puede:** personas físicas con actividad empresarial, profesional o arrendamiento cuyos ingresos del año no rebasen el límite (2026: $3,500,000). **No pueden** (art. 113-E LISR, página del SAT, verificado 21-dic-2026): socios, accionistas o integrantes de personas morales, o partes relacionadas (art. 90 LISR); residentes en el extranjero con establecimiento permanente en México. La versión de 2021 añadía quienes tengan ingresos sujetos a regímenes fiscales preferentes: confirmar si sigue vigente.
 - **ISR:** tasa de 1 % a 2.5 % sobre los ingresos **efectivamente cobrados** del mes, sin deducciones del negocio. Pagos mensuales **a más tardar el día 17** del mes siguiente.
 - **IVA:** RESICO no elimina el IVA. Si sus actividades están gravadas, cobra y declara IVA mensual.
 - **CFDI:** emitir factura por cada cobro; pedir facturas de sus gastos aunque no los deduzca para ISR (sirven para acreditar IVA).
 - **Requisitos:** e.firma vigente y Buzón Tributario habilitado.
 - **Declaración anual:** sí presenta anual en abril (art. 113-F LISR). **No aplica deducciones personales** por esos ingresos.
-- **Salida del régimen** (art. 113-I LISR; confirmar redacción vigente): rebasar el límite de ingresos, dejar de presentar pagos mensuales o la anual en los supuestos que marca la ley, o colocarse en un supuesto que lo impide (por ejemplo, volverse socio de una persona moral). Al salir pasa al régimen general que corresponda y normalmente no puede regresar.
+- **Salida del régimen:**
+  - Por incumplimiento (art. 113-I LISR, verificado 21-dic-2026): **omitir tres o más pagos mensuales en un año calendario, consecutivos o no**, o **no presentar la declaración anual**. La Suprema Corte resolvió en 2026 que la salida no requiere aviso previo del SAT.
+  - Por requisitos (art. 113-E): rebasar el límite de ingresos o caer en un supuesto que lo impide, como volverse socio de una persona moral.
+  - Al salir pasa al régimen general que corresponda (actividad empresarial y profesional, o arrendamiento). **Si puede regresar a RESICO no quedó confirmado:** verifícalo antes de afirmarlo.
 - **Cambio 2027:** hay versiones de que el límite aumenta para 2027. No lo des como hecho sin verlo en el DOF.
 
 ## 4. Facturas (CFDI) en el portal
 - Emitir, consultar y cancelar en el **portal de factura electrónica** del SAT (login propio; ver `portal-sat.md`).
-- **Cancelación:** requiere un **motivo** (01 con relación a un CFDI que lo sustituye; 02 sin relación con errores; 03 no se llevó a cabo la operación; 04 operación nominativa en factura global). En muchos casos el receptor debe aceptar la cancelación. Hay plazos para cancelar dentro del ejercicio. Emitir o cancelar es una **acción con confirmación** (reglas S4/S5 de la skill).
+- **Cancelación** (SAT, minisitio Factura y preguntas frecuentes de cancelación 2026, verificado 21-dic-2026). Siempre requiere un **motivo**:
+  - **01** Comprobante emitido con errores con relación: se indica el folio fiscal del CFDI que lo sustituye.
+  - **02** Comprobante emitido con errores sin relación: por ejemplo, RFC del cliente equivocado. Se cancela y después se emite uno nuevo.
+  - **03** No se llevó a cabo la operación.
+  - **04** Operación nominativa relacionada en una factura global.
+  - **Aceptación del receptor:** tiene **3 días hábiles** para aceptar o rechazar. Si no responde a la primera solicitud, se considera aceptada. Si ya rechazó una vez y no responde a las siguientes, queda "Plazo vencido" y la factura sigue vigente.
+  - **Sin aceptación del receptor**, entre otros casos: facturas de hasta $1,000 y operaciones con público en general.
+  - El plazo para cancelar dentro del ejercicio lo fija el CFF y la RMF del año: confírmalo antes de afirmarlo.
+  - Emitir o cancelar es una **acción con confirmación** (reglas S4/S5 de la skill).
 - **Sustitución:** primero se emite el CFDI nuevo y luego se cancela el anterior con motivo 01 relacionándolo.

@@ -23,7 +23,11 @@ Montos y plazos: ver `montos.md` y confirma el ejercicio antes de darlos.
 
 ## 2. Llaves de acceso
 - **Contraseña (antes CIEC):** 8 caracteres. Sirve para la mayoría de consultas, constancia y declaraciones sencillas. Se genera o cambia en línea con e.firma, o con SAT ID, o en oficina.
-- **e.firma:** archivos `.cer` y `.key` más clave privada. Primera vez presencial con cita y USB. Vigencia de 4 años. Renovación en línea con **CertiSAT Web** si sigue vigente o venció hace menos de 1 año; si venció hace más, por SAT ID o presencial.
+- **e.firma:** archivos `.cer` y `.key` más clave privada. Primera vez presencial con cita y USB. Vigencia de 4 años. Renovación en línea:
+  - **Vigente:** en **CertiSAT Web** con la propia e.firma.
+  - **Vencida hace hasta 1 año:** solicitud en **SAT ID** (respuesta en hasta 5 días hábiles) y luego renovación en CertiSAT Web con los `.cer`/`.key` vencidos y su clave.
+  - **Vencida hace más de 1 año:** solo presencial, con cita.
+  - Fuente: SAT, trámite 90298 "Solicitud de autorización para renovar el certificado de e.firma a través de SAT ID" (verificado 21-dic-2026).
 - **Buzón Tributario:** registrar y confirmar correo y celular. **No es obligatorio para todos:**
   - Asalariados con ingresos del ejercicio anterior **menores a $400,000** pueden optar por no habilitarlo.
   - Tampoco están obligadas las personas sin obligaciones ni actividad, ni contribuyentes suspendidos o cancelados.
@@ -78,5 +82,5 @@ Si se equivocó: **declaración complementaria** desde el mismo aplicativo.
   - Donativos a donatarias autorizadas.
 - **Beneficiarios:** el contribuyente, cónyuge o concubino, padres e hijos (y demás ascendientes o descendientes en línea recta), siempre que **sus ingresos del año sean menores a 1 UMA anual** (si los igualan o superan, ya no cuentan).
 - **RESICO:** quien tributa en RESICO **no puede** aplicar deducciones personales por esos ingresos.
-- **Regla de oro:** pagar con transferencia, tarjeta de crédito o débito o cheque nominativo (**nunca efectivo**, salvo excepciones como algunas colegiaturas), y pedir CFDI a su RFC con el **Uso de CFDI** correcto: D01 gastos médicos, D02 por incapacidad, D03 funerarios, D04 donativos, D05 intereses hipotecarios, D06 aportaciones al SAR, D07 primas de seguros médicos, D08 transporte escolar, D09 depósitos para el ahorro, D10 colegiaturas.
+- **Regla de oro:** pagar con transferencia, tarjeta de crédito o débito o cheque nominativo (**nunca efectivo**, salvo excepciones como algunas colegiaturas), y pedir CFDI a su RFC con el **Uso de CFDI** correcto: D01 gastos médicos, D02 por incapacidad, D03 funerarios, D04 donativos, D05 intereses hipotecarios, D06 aportaciones al SAR, D07 primas de seguros médicos, D08 transporte escolar obligatorio, D09 depósitos en cuentas para el ahorro, D10 colegiaturas (servicios educativos). Claves confirmadas en el minisitio de Deducciones personales del SAT el 21-dic-2026.
 - Las facturas de gastos personales deben pedirse a tiempo: muchos negocios solo facturan en el mismo mes o antes de cerrar el año.

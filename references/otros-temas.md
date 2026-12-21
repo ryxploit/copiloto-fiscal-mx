@@ -6,7 +6,8 @@ Cada tema es un resumen para orientar y detectar si el usuario tiene una obligac
 - Darse de alta en el régimen de arrendamiento (o RESICO si cumple requisitos).
 - Emitir CFDI por cada renta cobrada.
 - Pagos provisionales de ISR; IVA si renta para uso comercial (la casa habitación está exenta de IVA).
-- Puede deducir gastos reales con CFDI o una **deducción ciega del 35 %** sobre ingresos (más predial). Presenta anual.
+- Puede deducir gastos reales con CFDI (predial, mantenimiento, agua, intereses, seguros, entre otros) o, en lugar de ellos, una **deducción opcional del 35 % de las rentas cobradas, más el predial pagado** (art. 115 LISR, página del SAT, verificado 21-dic-2026). Presenta anual.
+- Si quien paga la renta es una persona moral, normalmente retiene el 10 % de ISR. Dato de fuentes secundarias: confírmalo.
 
 ## Plataformas tecnológicas (apps de transporte, hospedaje, ventas en línea)
 - Las plataformas suelen retener ISR e IVA. Según el monto y las reglas vigentes, la retención puede ser **pago definitivo** o puede elegirse acumular. Confirmar en la LISR y RMF vigentes.
@@ -18,7 +19,12 @@ Cada tema es un resumen para orientar y detectar si el usuario tiene una obligac
 - Criptoactivos: la ganancia por venta es ingreso; el tratamiento depende del caso. Recomendar contador.
 
 ## Venta de casa, auto o acciones
-- **Casa habitación:** la venta puede estar exenta de ISR hasta cierto monto en UDIS si fue la casa del vendedor y no se usó la exención en los 3 años previos. El notario calcula y retiene; se informa en la anual.
+- **Casa habitación** (art. 93 fr. XIX inc. a LISR, página del SAT, verificado 21-dic-2026):
+  - La venta está exenta de ISR **hasta 700,000 UDIS**, si se formaliza ante notario.
+  - El vendedor no debe haber vendido otra casa con esta exención en los **3 años anteriores**, y lo manifiesta bajo protesta ante el notario.
+  - El terreno cuenta como casa habitación hasta 3 veces el área construida.
+  - Si el precio rebasa el límite, el excedente paga ISR.
+  - El notario calcula y entera el impuesto. Para convertir las UDIS a pesos se usa el valor del día de la venta.
 - **Auto u otros bienes muebles usados:** exento si el precio de venta no supera el de compra; si hay ganancia, puede causar ISR.
 - **Acciones:** según si cotizan en bolsa o no; tratamiento distinto. Recomendar contador.
 
@@ -41,4 +47,7 @@ Cada tema es un resumen para orientar y detectar si el usuario tiene una obligac
 ## Multas, créditos fiscales y medios de defensa
 - **Multas:** pueden reducirse si se pagan antes de que el SAT las descubra o dentro de ciertos plazos. Explicar opciones, no decidir.
 - **Créditos fiscales y garantía:** si hay un adeudo determinado, puede pagarse, pedirse pago en parcialidades o garantizarse mientras se impugna.
-- **Medios de defensa:** recurso de revocación (ante el SAT), juicio de nulidad (TFJA) o queja ante **PRODECON** (gratuita). Presentarlos queda fuera del alcance; recomendar PRODECON o abogado y avisar que tienen plazos cortos (normalmente 30 días hábiles para el recurso de revocación).
+- **Medios de defensa:** recurso de revocación (ante el SAT), juicio de nulidad (TFJA) o queja ante **PRODECON** (gratuita). Presentarlos queda fuera del alcance; recomendar PRODECON o abogado y avisar que tienen plazos cortos. Recurso de revocación (art. 121 CFF; ficha del trámite en el Anexo 2 de la RMF 2026, primera modificación DOF 17-jul-2026, verificado 21-dic-2026):
+  - Por regla general, dentro de los **30 días siguientes** a que surta efectos la notificación. Se cuentan días hábiles: el art. 12 del CFF manda contar así los plazos fijados en días. Esto último no lo confirmé en el texto oficial.
+  - Se presenta por Buzón Tributario con e.firma.
+  - Si es contra el procedimiento de ejecución (remates), el plazo es de **10 días** desde la convocatoria de remate.
