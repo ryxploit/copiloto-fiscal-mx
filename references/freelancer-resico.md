@@ -42,7 +42,10 @@ Montos y estado de verificación en `montos.md`.
   - Por requisitos (art. 113-E): rebasar el límite de ingresos o caer en un supuesto que lo impide, como volverse socio de una persona moral.
   - Al salir pasa al régimen general que corresponda (actividad empresarial y profesional, o arrendamiento).
   - **Sí puede regresar:** según el art. 113-E vigente, quien deja RESICO puede volver a partir del ejercicio siguiente si sus ingresos del ejercicio anterior no excedieron de **$5,000,000** y está al corriente con sus obligaciones fiscales.
-- **Límite nuevo:** el texto vigente de la LISR (reforma DOF 13-nov-2026) fija el límite en **$5,000,000** de ingresos del ejercicio anterior. Antes era $3,500,000. No confirmé en los transitorios desde qué fecha aplica (lo más probable es el 1 de enero de 2027): verifícalo antes de decirle a alguien con ingresos entre 3.5 y 5 millones que puede entrar.
+- **Límite nuevo: $5,000,000 desde el 1 de enero de 2027.** Lo fija el decreto publicado en el DOF el 13-nov-2026, cuyo **Transitorio Único** dice: "El presente Decreto entrará en vigor el 1 de enero de 2027". Revisé el decreto completo el 21-dic-2026 y no trae ninguna disposición transitoria especial para RESICO.
+  - **Hasta el 31-dic-2026** rige el límite anterior, $3,500,000.
+  - **Desde 2027:** pueden optar por RESICO quienes no hayan rebasado $5,000,000 en el ejercicio anterior. Si en cualquier momento del año los ingresos pasan de $5,000,000, salen del régimen.
+  - Que los ingresos de 2026 cuenten como "ejercicio anterior" para entrar en 2027 es una lectura del texto, no una regla expresa. Si alguien está entre 3.5 y 5 millones, recomienda confirmar con un contador o con el SAT.
 - **Retención:** cuando una persona moral le paga a un contribuyente RESICO, le retiene **1.25 %** de ISR (art. 113-J LISR).
 
 ## 4. Facturas (CFDI) en el portal
