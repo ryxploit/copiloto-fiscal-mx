@@ -47,13 +47,15 @@ Funciona en [Claude Code](https://claude.com/claude-code) y en [Codex](https://g
 **Claude Code:**
 
 ```bash
-git clone https://github.com/ryxploit/copiloto-fiscal-mx.git ~/.claude/skills/tramites-sat-mexico
+git clone https://github.com/ryxploit/copiloto-fiscal-mx.git \
+  ~/.claude/skills/tramites-sat-mexico
 ```
 
 **Codex:**
 
 ```bash
-git clone https://github.com/ryxploit/copiloto-fiscal-mx.git ~/.agents/skills/tramites-sat-mexico
+git clone https://github.com/ryxploit/copiloto-fiscal-mx.git \
+  ~/.agents/skills/tramites-sat-mexico
 ```
 
 **Los dos:** clona en la carpeta de Claude Code y crea un enlace para Codex, así solo actualizas una copia.
@@ -88,9 +90,9 @@ SKILL.md                         Alcance, reglas generales y reglas de seguridad
 agents/openai.yaml               Nombre y descripción que muestra Codex
 references/
   montos.md                      Montos por ejercicio, con fuente y fecha
-  personas-fisicas.md            Constancia, 32-D, llaves, Buzón, anual, devoluciones, deducciones
+  personas-fisicas.md            Constancia, 32-D, Buzón, anual, deducciones
   freelancer-resico.md           Alta, honorarios, RESICO, CFDI
-  otros-temas.md                 Arrendamiento, plataformas, inversiones, venta de bienes, multas
+  otros-temas.md                 Rentas, plataformas, inversiones, multas
   sas.md                         Sociedad por Acciones Simplificada
   portal-sat.md                  Cómo moverse en el portal del SAT (puede cambiar)
 ```
