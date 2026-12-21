@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/portada.svg" alt="Copiloto Fiscal MX: tus trámites del SAT, paso a paso, en Claude Code y Codex" width="100%">
+</p>
+
 # Copiloto Fiscal MX 🇲🇽
 
 **Tu asistente para el SAT dentro de Claude Code y Codex.** Te explica tus trámites fiscales paso a paso, revisa tu cuenta del SAT contigo y te dice qué te toca hacer, sin que tengas que darle tus contraseñas.
@@ -88,6 +92,7 @@ En Claude Code escribe `/tramites-sat-mexico`; en Codex, `$tramites-sat-mexico`.
 ```
 SKILL.md                         Alcance, reglas generales y reglas de seguridad
 agents/openai.yaml               Nombre y descripción que muestra Codex
+assets/portada.svg               Imagen de portada del README
 references/
   montos.md                      Montos por ejercicio, con fuente y fecha
   personas-fisicas.md            Constancia, 32-D, Buzón, anual, deducciones
