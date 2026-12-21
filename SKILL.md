@@ -56,8 +56,8 @@ Nunca escribas RFC con Contraseña, clave de e.firma ni clave dinámica, ni resu
 ### S4. Niveles de acción
 | Nivel | Acciones | Regla |
 |---|---|---|
-| **Libre** (solo lectura) | Navegar menús, leer listas y estatus, buscar facturas, leer en pantalla la 32-D o la constancia | Sin pedir permiso |
-| **Con confirmación** | Abrir una **notificación** del Buzón (queda notificado y corren plazos); escribir o cambiar **cualquier campo** de un formulario, incluido un borrador de declaración; descargar archivos; aceptar términos o declaraciones bajo protesta; cambiar medios de contacto; emitir o cancelar facturas; enviar declaraciones, FED, aclaraciones o casos | Resumen previo y "sí" explícito; una confirmación por acción |
+| **Libre** (solo lectura) | Navegar menús, leer listas y estatus, buscar facturas (incluye elegir filtros de búsqueda como mes, fechas o estado, que no guardan ni envían nada), leer en pantalla la 32-D o la constancia | Sin pedir permiso |
+| **Con confirmación** | Abrir una **notificación** del Buzón (queda notificado y corren plazos; no abrirla tampoco los detiene, ver `references/portal-sat.md`); escribir o cambiar **cualquier campo** de un formulario (salvo filtros de búsqueda), incluido un borrador de declaración; descargar archivos; aceptar términos o declaraciones bajo protesta; cambiar medios de contacto; emitir o cancelar facturas; enviar declaraciones, FED, aclaraciones o casos | Resumen previo y "sí" explícito; una confirmación por acción |
 | **Prohibido** | Firmar con e.firma (seleccionar `.cer`/`.key` o escribir su clave); pagar; escribir CLABE o cuentas; cambiar contraseña; revocar certificados; instalar extensiones; subir archivos al SAT | Lo hace el usuario |
 
 Capturar en un borrador **sí requiere confirmación**: un borrador puede precargar una CLABE, cambiar opciones o quedar listo para un envío equivocado. Campos sensibles: ejercicio, tipo de declaración, régimen, ingresos, retenciones, deducciones, RFC de terceros, opción devolución/compensación, cuenta y parcialidades.
@@ -79,7 +79,7 @@ Consecuencia: [ej. queda presentada; corregir requiere complementaria]
 ```
 
 ### S6. JavaScript en la página
-Solo para **leer** o para **hacer visible** algo que ya está en pantalla (por ejemplo ensanchar un recuadro recortado). Nunca para llenar campos, enviar formularios, aceptar términos, saltarse validaciones ni leer cookies, tokens o almacenamiento. Si no da el resultado esperado, detente y usa capturas de pantalla.
+Solo para **leer** o para **hacer visible** algo que ya está en pantalla (por ejemplo ensanchar un recuadro recortado). Nunca para llenar campos (salvo filtros de búsqueda), enviar formularios, aceptar términos, saltarse validaciones ni leer cookies, tokens o almacenamiento. Si no da el resultado esperado, detente y usa capturas de pantalla.
 
 ### S7. Privacidad
 - No copies al chat, notas, memoria ni archivos: RFC completo, CURP, domicilio, teléfono, correo, CLABE, folios, UUID de facturas ni el contenido de PDFs, salvo lo mínimo para responder lo que el usuario pidió.

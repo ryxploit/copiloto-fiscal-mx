@@ -31,6 +31,12 @@ El portal del SAT suele fallar o ir lento, sobre todo en temporada de declaracio
 - **Cada servicio puede pedir su propio inicio de sesión.** La sesión del Buzón sirve para la constancia, pero no para la 32-D ni para facturas. Cuando aparezca otra pantalla de login, pide al usuario que vuelva a entrar ahí.
 - La sesión caduca tras unos minutos sin actividad. Si vuelve el login, pide al usuario que entre de nuevo.
 
+## Notificaciones: ignorarlas no detiene los plazos
+Explícalo siempre que haya una notificación pendiente (art. 134 CFF, verificado 21-dic-2026):
+- El contribuyente tiene **3 días** para abrir el documento, contados desde el día siguiente al envío del aviso (hábiles, por la regla general del art. 12 CFF).
+- Si no lo abre, **se tiene por notificado al cuarto día** y los plazos legales empiezan a correr igual.
+- Por eso no recomiendes dejarla sin abrir. Di la fecha del aviso y cuándo se cumple el cuarto día, y pregunta si quiere abrirla. Si el plazo ya pasó, trátala como notificada y sugiere atenderla de inmediato.
+
 ## Mapa del portal (observado 20-dic-2026)
 | Qué | Cómo llegar | Qué esperar |
 |---|---|---|
@@ -55,7 +61,7 @@ El portal del SAT suele fallar o ir lento, sobre todo en temporada de declaracio
   - CFDI de nómina: suman lo pagado; el sueldo bruto puede ser mayor.
 
 ## Rutina "revisa mi buzón"
-1. **Mis notificaciones:** reporta el total pendiente y, por fila, autoridad, acto y fecha, **sin abrir documentos**. Si hay pendientes, explica que abrirlas inicia plazos y pregunta.
+1. **Mis notificaciones:** reporta el total pendiente y, por fila, autoridad, acto y fecha, **sin abrir documentos**. Si hay pendientes, explica que abrirlas inicia plazos y que no abrirlas tampoco los evita (se tienen por notificadas al cuarto día), da la fecha límite y pregunta.
 2. **Mis comunicados:** resume los no leídos por asunto.
 3. **Mis documentos → Cobranza:** di si hay líneas de captura.
 4. **Medios de contacto:** confirma que hay correo y celular registrados, sin mostrarlos completos ni cambiarlos.

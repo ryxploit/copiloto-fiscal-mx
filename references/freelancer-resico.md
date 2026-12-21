@@ -20,14 +20,15 @@ Esto es orientación general. Elegir régimen y calcular impuestos con cifras re
 - **Gastos deducibles del negocio:** estrictamente indispensables, con CFDI a su RFC, pagados con medio bancario si pasan de $2,000, y registrados. Las inversiones (equipo, auto) se deducen por porcentajes anuales.
 - **Contabilidad:** llevarla según el régimen; la contabilidad electrónica tiene excepciones (por ejemplo, quien usa "Mis cuentas" o está en RESICO). Confirmar en la RMF vigente.
 - **DIOT:** declaración informativa de operaciones con terceros, cuando aplique; RESICO está relevado según la RMF 2026 (confirmar para el año que se pregunte).
-- **Declaración anual** en abril.
+- **Declaración anual** en abril (RESICO tiene un relevo; ver sección 3).
 - **Complementarias:** se usan para corregir una declaración ya presentada.
 - **Si contrata personal:** registro patronal en IMSS, CFDI de nómina, retenciones de ISR y pago de cuotas. Esto queda fuera del alcance: recomienda contador.
 
 ## 3. RESICO (Régimen Simplificado de Confianza), personas físicas
 Montos y estado de verificación en `montos.md`.
-- **Quién puede:** personas físicas con actividad empresarial, profesional o arrendamiento cuyos ingresos no rebasen el límite ($3,500,000 en 2026; $5,000,000 en el texto vigente, ver abajo). Solo pueden realizar esas actividades.
-- **No pueden** (art. 113-E LISR, texto vigente con última reforma DOF 13-nov-2026, verificado 21-dic-2026):
+- **Quién puede:** personas físicas con actividad empresarial, profesional o arrendamiento cuyos ingresos no rebasen el límite ($3,500,000 hasta el 31-dic-2026; $5,000,000 desde el 1-ene-2027, ver abajo).
+- **Compatible con sueldo e intereses:** también puede estar en RESICO quien además recibe salarios (Capítulo I) o intereses (Capítulo VI), si el **total** de esos ingresos del ejercicio anterior no pasa del límite (art. 113-E LISR, verificado 21-dic-2026). El sueldo sigue pagando ISR por su propio régimen. Con otros tipos de ingreso, confirmar con un contador.
+- **No pueden** (art. 113-E LISR, texto con última reforma DOF 13-nov-2026, verificado 21-dic-2026):
   1. Socios, accionistas o integrantes de personas morales, o partes relacionadas (art. 90 LISR).
   2. Residentes en el extranjero con uno o varios establecimientos permanentes en México.
   3. Quienes tengan ingresos sujetos a regímenes fiscales preferentes.
@@ -36,12 +37,12 @@ Montos y estado de verificación en `montos.md`.
 - **IVA:** RESICO no elimina el IVA. Si sus actividades están gravadas, cobra y declara IVA mensual.
 - **CFDI:** emitir factura por cada cobro; pedir facturas de sus gastos aunque no los deduzca para ISR (sirven para acreditar IVA).
 - **Requisitos:** e.firma vigente y Buzón Tributario habilitado.
-- **Declaración anual:** sí presenta anual en abril (art. 113-F LISR). **No aplica deducciones personales** por esos ingresos.
+- **Declaración anual:** la ley la pide en abril (art. 113-F LISR), pero **queda relevado quien opta por considerar definitivos sus pagos mensuales**, únicamente por sus ingresos RESICO (regla 3.13.7 RMF; SAT, confirmado para la anual 2025). Quien quiera puede presentarla. Si tuvo sueldo u otros ingresos, revisa por separado si esos lo obligan (`personas-fisicas.md`). Confirma la regla para el ejercicio que se pregunte. **No aplica deducciones personales** por esos ingresos.
 - **Salida del régimen:**
-  - Por incumplimiento (art. 113-I LISR, verificado 21-dic-2026): **omitir tres o más pagos mensuales en un año calendario, consecutivos o no**, o **no presentar la declaración anual**. La Suprema Corte resolvió en 2026 que la salida no requiere aviso previo del SAT.
+  - Por incumplimiento (art. 113-I LISR, verificado 21-dic-2026): **omitir tres o más pagos mensuales en un año calendario, consecutivos o no**, o **no presentar la declaración anual** cuando esté obligado (ver el relevo de arriba). La Suprema Corte resolvió en 2026 que la salida no requiere aviso previo del SAT.
   - Por requisitos (art. 113-E): rebasar el límite de ingresos o caer en un supuesto que lo impide, como volverse socio de una persona moral.
   - Al salir pasa al régimen general que corresponda (actividad empresarial y profesional, o arrendamiento).
-  - **Sí puede regresar:** según el art. 113-E vigente, quien deja RESICO puede volver a partir del ejercicio siguiente si sus ingresos del ejercicio anterior no excedieron de **$5,000,000** y está al corriente con sus obligaciones fiscales.
+  - **Sí puede regresar:** según el art. 113-E con la reforma que aplica desde el 1-ene-2027, quien deja RESICO puede volver a partir del ejercicio siguiente si sus ingresos del ejercicio anterior no excedieron de **$5,000,000** y está al corriente con sus obligaciones fiscales.
 - **Límite nuevo: $5,000,000 desde el 1 de enero de 2027.** Lo fija el decreto publicado en el DOF el 13-nov-2026, cuyo **Transitorio Único** dice: "El presente Decreto entrará en vigor el 1 de enero de 2027". Revisé el decreto completo el 21-dic-2026 y no trae ninguna disposición transitoria especial para RESICO.
   - **Hasta el 31-dic-2026** rige el límite anterior, $3,500,000.
   - **Desde 2027:** pueden optar por RESICO quienes no hayan rebasado $5,000,000 en el ejercicio anterior. Si en cualquier momento del año los ingresos pasan de $5,000,000, salen del régimen.

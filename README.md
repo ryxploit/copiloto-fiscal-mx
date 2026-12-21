@@ -18,7 +18,7 @@
 | Recuperar tu saldo a favor | Te explica la devolución automática, cuándo necesitas e.firma y cuándo usar el FED |
 | Aprovechar tus deducciones | Revisa topes (5 UMA, colegiaturas, PPR, lentes), claves de uso de CFDI y qué facturas te faltan |
 | Sacar tu constancia o tu opinión de cumplimiento | Te guía, o la saca contigo en tu navegador mientras tú inicias sesión |
-| Revisar tu Buzón Tributario | Lista tus notificaciones y adeudos **sin abrir nada que inicie plazos** |
+| Revisar tu Buzón Tributario | Lista tus notificaciones y adeudos sin abrirlas por ti, y **te avisa cuándo vencen aunque no las abras** |
 | Revisar tus facturas del año | Busca tus CFDI emitidos y recibidos y te señala cuáles son deducibles |
 | Empezar como freelancer | Te explica alta, régimen, RESICO, CFDI, pagos mensuales y avisos al RFC |
 | Abrir una SAS | Te da la guía básica y te advierte de sus riesgos |

@@ -40,11 +40,11 @@ Montos y plazos: ver `montos.md` y confirma el ejercicio antes de darlos.
 Pregunta la situación del usuario. Normalmente **debe presentarla** si en el ejercicio:
 - Tuvo ingresos por salarios de **dos o más patrones al mismo tiempo**, aunque no rebase $400,000.
 - **Dejó de trabajar antes del 31 de diciembre**, salvo que sus ingresos fueran solo por salarios en México, de hasta $400,000 y de un solo patrón a la vez.
-- Ganó **más de $400,000** por salarios (salvo que su único patrón le haya emitido CFDI de nómina por todo y le haya hecho el cálculo anual; confirmar con la regla vigente).
+- Ganó **más de $400,000** por salarios (salvo que cumpla todo esto: un solo patrón, sin ISR a cargo en la anual, CFDI de nómina por la totalidad e intereses nominales de hasta $20,000; ver `montos.md`).
 - Cobró salarios de un patrón **no obligado a retener** (por ejemplo, del extranjero u organismos internacionales).
 - Tuvo **otros ingresos**: honorarios, actividad empresarial, arrendamiento, plataformas, intereses reales altos, venta de bienes, premios u otros.
 - Recibió **indemnización, jubilación, pensión o prima de antigüedad** gravadas.
-- Fue **RESICO** (presenta anual en abril; ver `freelancer-resico.md`).
+- Fue **RESICO** y no optó por considerar definitivos sus pagos mensuales, o tuvo además otros ingresos que obliguen a declarar (ver `freelancer-resico.md`).
 
 **Puede presentarla voluntariamente** quien no está obligado, para aplicar deducciones personales y pedir saldo a favor. Si no tiene deducciones, normalmente no gana nada presentándola.
 
@@ -71,7 +71,7 @@ Si se equivocó: **declaración complementaria** desde el mismo aplicativo.
 - **Consultar estatus:** sat.gob.mx → **Devoluciones y compensaciones** → **Consulta tu devolución**. Si sale *Rechazada*, ver "Detalle" y corregir con complementaria o FED. Si se autorizó pero no se pagó por CLABE errónea: trámite de **sustitución de cuenta CLABE**.
 
 ## 5. Deducciones personales
-- **Tope global:** lo menor entre 5 UMA anuales o 15 % de los ingresos totales. **Fuera del tope global:** colegiaturas (tope propio), donativos (límite propio), aportaciones voluntarias al retiro y gastos médicos por incapacidad o discapacidad.
+- **Tope global:** lo menor entre 5 UMA anuales o 15 % de los ingresos totales. **Fuera del tope global:** colegiaturas (tope propio), aportaciones voluntarias al retiro (fracción V) y gastos médicos por incapacidad o discapacidad. **Los donativos sí cuentan dentro del tope global** desde la reforma DOF 12-nov-2021, además de su límite propio (art. 151 LISR, verificado 21-dic-2026).
 - **Deducibles:**
   - Salud: honorarios médicos, dentales, psicología y nutrición (con título profesional), hospitalarios, análisis clínicos, prótesis, lentes graduados (tope por persona).
   - Colegiaturas de preescolar a bachillerato en escuela privada con RVOE, y transporte escolar cuando es obligatorio.
@@ -82,5 +82,5 @@ Si se equivocó: **declaración complementaria** desde el mismo aplicativo.
   - Donativos a donatarias autorizadas.
 - **Beneficiarios:** el contribuyente, cónyuge o concubino, padres e hijos (y demás ascendientes o descendientes en línea recta), siempre que **sus ingresos del año sean menores a 1 UMA anual** (si los igualan o superan, ya no cuentan).
 - **RESICO:** quien tributa en RESICO **no puede** aplicar deducciones personales por esos ingresos.
-- **Regla de oro:** pagar con transferencia, tarjeta de crédito o débito o cheque nominativo (**nunca efectivo**, salvo excepciones como algunas colegiaturas), y pedir CFDI a su RFC con el **Uso de CFDI** correcto: D01 gastos médicos, D02 por incapacidad, D03 funerarios, D04 donativos, D05 intereses hipotecarios, D06 aportaciones al SAR, D07 primas de seguros médicos, D08 transporte escolar obligatorio, D09 depósitos en cuentas para el ahorro, D10 colegiaturas (servicios educativos). Claves confirmadas en el minisitio de Deducciones personales del SAT el 21-dic-2026.
+- **Regla de oro:** pagar con transferencia, tarjeta de crédito o débito o cheque nominativo (**nunca efectivo**, tampoco colegiaturas; el SAT solo puede liberar de esto en zonas rurales sin servicios financieros), y pedir CFDI a su RFC con el **Uso de CFDI** correcto: D01 gastos médicos, D02 por incapacidad, D03 funerarios, D04 donativos, D05 intereses hipotecarios, D06 aportaciones al SAR, D07 primas de seguros médicos, D08 transporte escolar obligatorio, D09 depósitos en cuentas para el ahorro, D10 colegiaturas (servicios educativos). Claves confirmadas en el minisitio de Deducciones personales del SAT el 21-dic-2026.
 - Las facturas de gastos personales deben pedirse a tiempo: muchos negocios solo facturan en el mismo mes o antes de cerrar el año.

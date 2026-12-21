@@ -14,7 +14,7 @@ Estado: **Confirmado** = visto en fuente oficial en la fecha indicada. **Por con
 ## Deducciones personales (art. 151 LISR)
 | Concepto | Regla | Ejercicio 2025 (anual abril 2026) | Ejercicio 2026 (anual abril 2027) | Fuente | Estado |
 |---|---|---|---|---|---|
-| Tope global | Lo menor entre 5 UMA anuales o 15 % de ingresos totales (incluye exentos) | 5 UMA = $206,367.60 | 5 UMA = $213,973.20 | Art. 151 LISR; SAT Deducciones personales | Confirmado (regla de ley) |
+| Tope global | Lo menor entre 5 UMA anuales o 15 % de ingresos totales (incluye exentos). Los donativos sí cuentan dentro; solo la fracción V (retiro) está excluida | 5 UMA = $206,367.60 | 5 UMA = $213,973.20 | Art. 151 LISR; SAT Deducciones personales | Confirmado (regla de ley) |
 | PPR / aportaciones complementarias de retiro | Lo menor entre 10 % del ingreso acumulable o 5 UMA anuales; fuera del tope global | $206,367.60 | $213,973.20 | Art. 151 fr. V LISR; SAT | Confirmado 20-dic-2026 |
 | Dependientes (cónyuge, padres, hijos) | Sus ingresos del año deben ser **menores** a 1 UMA anual (si igualan o superan, no cuentan) | menos de $41,273.52 | menos de $42,794.64 | Art. 151 LISR (texto: "igual o superior" excluye; la ley dice salario mínimo, el SAT lo aplica en UMA por la desindexación de 2016) | Confirmado; ver nota |
 | Gastos funerarios | Hasta 1 UMA anual | $41,273.52 | $42,794.64 | Art. 151 fr. II LISR | Confirmado (regla de ley) |
@@ -31,7 +31,7 @@ Estado: **Confirmado** = visto en fuente oficial en la fecha indicada. **Por con
 | Profesional técnico | $17,100 | ídem | Confirmado |
 | Bachillerato o equivalente | $24,500 | ídem | Confirmado |
 
-Si en el mismo año un alumno cursa dos niveles, se aplica un solo tope: el del nivel más alto.
+Si en el mismo año un alumno cursa dos niveles, se aplica un solo tope: el del nivel con el **monto** más alto, sin importar cuál inició o concluyó. Ejemplo: preescolar y primaria → $14,200 (el de preescolar). Fuente: SAT, minisitio de colegiaturas (verificado 21-dic-2026).
 
 ## Declaración anual y devolución automática
 Estas reglas vienen de la RMF de cada año y pueden cambiar. **Confirmadas solo para la anual del ejercicio 2025, presentada en 2026.** Para la anual del ejercicio 2026 (abril 2027), verifica en la RMF 2027 y en el minisitio de la Declaración Anual antes de afirmarlas.
@@ -44,7 +44,8 @@ Estas reglas vienen de la RMF de cada año y pueden cambiar. **Confirmadas solo 
 | Tope de devolución automática | $150,000; arriba, FED con e.firma | Por confirmar | Regla 2.3.2 RMF |
 | Ventana de devolución automática | Declaraciones presentadas del 1-abr al 31-jul | Por confirmar | Minisitio Declaración Anual |
 | Pago en parcialidades | Hasta 6, si se presenta en tiempo | Por confirmar | Art. 150 LISR / RMF |
-| Asalariados exentos de presentar | Ingresos ≤ $400,000 de un solo patrón que emitió CFDI de nómina por todo | Por confirmar | Art. 98 LISR / SAT |
+| Asalariados no obligados: hasta $400,000 | Salarios de un solo patrón que no pasen de $400,000 | Por confirmar | Art. 98 LISR / minisitio SAT |
+| Asalariados relevados: más de $400,000 | Un solo patrón, sin ISR a cargo en la anual, CFDI de nómina por la totalidad e intereses nominales de hasta $20,000 | Por confirmar | Minisitio SAT, Quiénes deben presentarla (verificado 21-dic-2026) |
 
 ## Buzón Tributario
 | Regla | Dato | Fuente | Verificado |
@@ -62,6 +63,7 @@ Estas reglas vienen de la RMF de cada año y pueden cambiar. **Confirmadas solo 
 | Retención por personas morales | 1.25 % | Art. 113-J LISR | Confirmado |
 | Tasa ISR | 1 % a 2.5 % sobre ingresos cobrados, según el monto mensual | Art. 113-E LISR | Confirmado (regla de ley) |
 | Pagos | Mensuales, a más tardar el día 17 del mes siguiente | Art. 113-E LISR | Confirmado |
+| Declaración anual | La ley la pide (art. 113-F), pero queda relevado quien opta por considerar definitivos sus pagos mensuales, solo por sus ingresos RESICO | Regla 3.13.7 RMF; minisitio y preguntas frecuentes SAT (verificado 21-dic-2026) | Confirmado para la anual 2025; por confirmar para la 2026 |
 
 ## SAS
 | Concepto | Dato | Fuente | Estado |

@@ -36,7 +36,7 @@ Cada tema es un resumen para orientar y detectar si el usuario tiene una obligac
 - Puede acreditar impuestos pagados en el extranjero con comprobante, dentro de límites. Recomendar contador.
 
 ## Donativos
-- Deducibles solo a **donatarias autorizadas** (lista en el portal del SAT), con CFDI de donativo. Límite propio fuera del tope global.
+- Deducibles solo a **donatarias autorizadas** (lista en el portal del SAT), con CFDI de donativo. Tienen límite propio y **además cuentan dentro del tope global** de deducciones personales (art. 151 LISR, último párrafo).
 
 ## Discrepancia fiscal
 - Ocurre cuando lo que gasta o deposita una persona (tarjetas, compras, depósitos) supera lo que declaró como ingresos. Aplica incluso a quien no está obligado a declarar.
@@ -45,7 +45,7 @@ Cada tema es un resumen para orientar y detectar si el usuario tiene una obligac
 ## Cartas invitación y requerimientos
 - **Carta invitación:** aviso del SAT que invita a corregir algo (declaración omitida, diferencias). No es una sanción, pero conviene atenderla.
 - **Requerimiento:** acto formal con plazo legal para responder.
-- Qué hacer en la skill: leer y explicar qué pide el documento, quién lo emite y qué plazo tiene. **No responder** por el usuario. Recordar que abrir una notificación del Buzón la tiene por notificada (empieza el plazo).
+- Qué hacer en la skill: leer y explicar qué pide el documento, quién lo emite y qué plazo tiene. **No responder** por el usuario. Recordar que abrir una notificación del Buzón la tiene por notificada (empieza el plazo), y que **no abrirla no detiene nada**: si no se abre en 3 días, se tiene por notificada al cuarto (art. 134 CFF).
 
 ## Multas, créditos fiscales y medios de defensa
 - **Multas:** pueden reducirse si se pagan antes de que el SAT las descubra o dentro de ciertos plazos. Explicar opciones, no decidir.
