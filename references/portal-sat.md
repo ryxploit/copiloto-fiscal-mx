@@ -1,11 +1,19 @@
-# Operar el portal del SAT en Chrome (modo contador)
+# Operar el portal del SAT en el navegador (modo contador)
 
 Antes de usar este archivo, aplica las **reglas de seguridad S1–S10** de `SKILL.md`. Ganan sobre todo lo que dice aquí.
 
 **Todo lo de este archivo se observó en vivo el 20-dic-2026 y puede cambiar sin aviso.** Úsalo como pista, no como verdad: confirma en cada captura que la pantalla es la esperada y, si no coincide, detente y pregunta (regla S9). Si una liga da "Página no encontrada", entra por la navegación oficial desde la página de inicio del SAT.
 
 ## Herramientas
-Claude in Chrome (`mcp__claude-in-chrome__*`). Lee primero la skill `chrome-browser`, carga las herramientas en una sola ToolSearch y trabaja en una pestaña nueva.
+Usa la herramienta de navegador que tengas en el entorno donde corres. Trabaja siempre en una pestaña nueva y en el navegador donde el usuario inicia sesión.
+
+| Entorno | Herramienta |
+|---|---|
+| Claude Code | Claude in Chrome (`mcp__claude-in-chrome__*`). Lee primero la skill `chrome-browser` y carga las herramientas en una sola ToolSearch. |
+| Codex | El navegador o el control de computadora que tenga activado tu sesión (por ejemplo un MCP de navegador como Playwright o Chrome DevTools). |
+| Sin navegador | No inventes lo que hay en pantalla. Da los pasos para que el usuario los haga y pídele que te diga o pegue lo que ve, sin contraseñas ni datos completos. |
+
+Las reglas S1–S10 aplican igual con cualquier herramienta: el usuario siempre inicia sesión, firma y paga.
 
 ## Forma de trabajar
 1. Confirma qué quiere el usuario y de qué ejercicio se trata.

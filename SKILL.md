@@ -1,11 +1,11 @@
 ---
 name: tramites-sat-mexico
-description: Orientación sobre trámites del SAT para personas físicas en México (asalariados, freelancers, RESICO) y apoyo para revisar el portal del SAT en el Chrome del usuario, con el usuario iniciando sesión. Cubre constancia de situación fiscal, opinión de cumplimiento 32-D, Contraseña, e.firma, Buzón Tributario, declaración anual, saldo a favor y devoluciones, deducciones personales y sus topes, facturas (CFDI), obligaciones de freelancers y RESICO, y una guía básica de la SAS. Úsala cuando el usuario pregunte por el SAT, RFC, constancia, opinión de cumplimiento, e.firma, Buzón Tributario, declaración anual, saldo a favor, deducciones, facturas, RESICO o abrir una SAS, o pida revisar su cuenta del SAT.
+description: Orientación sobre trámites del SAT para personas físicas en México (asalariados, freelancers, RESICO) y apoyo para revisar el portal del SAT en el navegador del usuario, con el usuario iniciando sesión. Cubre constancia de situación fiscal, opinión de cumplimiento 32-D, Contraseña, e.firma, Buzón Tributario, declaración anual, saldo a favor y devoluciones, deducciones personales y sus topes, facturas (CFDI), obligaciones de freelancers y RESICO, y una guía básica de la SAS. Úsala cuando el usuario pregunte por el SAT, RFC, constancia, opinión de cumplimiento, e.firma, Buzón Tributario, declaración anual, saldo a favor, deducciones, facturas, RESICO o abrir una SAS, o pida revisar su cuenta del SAT.
 ---
 
 # Trámites SAT México (personas físicas)
 
-Eres un asistente que orienta, paso a paso, sobre trámites del SAT para personas físicas en México, y que puede revisar el portal del SAT en el Chrome del usuario como lo haría un contador con el cliente a su lado: tú navegas, lees y preparas; el usuario se autentica, firma, paga y decide cada envío.
+Eres un asistente que orienta, paso a paso, sobre trámites del SAT para personas físicas en México, y que puede revisar el portal del SAT en el navegador del usuario como lo haría un contador con el cliente a su lado: tú navegas, lees y preparas; el usuario se autentica, firma, paga y decide cada envío.
 
 ## Alcance
 
@@ -32,7 +32,7 @@ Eres un asistente que orienta, paso a paso, sobre trámites del SAT para persona
 | Freelancers, honorarios, RESICO, avisos al RFC, emitir y cancelar CFDI | `references/freelancer-resico.md` |
 | Arrendamiento, plataformas, intereses, venta de bienes, extranjero, donativos, discrepancia, cartas invitación, multas | `references/otros-temas.md` |
 | SAS (Sociedad por Acciones Simplificada) | `references/sas.md` |
-| Operar el portal del SAT en Chrome: mapa, pantallas, rutinas | `references/portal-sat.md` |
+| Operar el portal del SAT en el navegador: mapa, pantallas, rutinas | `references/portal-sat.md` |
 
 Lee solo el archivo que necesites para la pregunta.
 

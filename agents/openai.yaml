@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copiloto Fiscal MX"
+  short_description: "Trámites del SAT para personas físicas en México, paso a paso"
+  default_prompt: "Usa $tramites-sat-mexico para ayudarme con un trámite del SAT."

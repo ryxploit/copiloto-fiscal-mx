@@ -1,6 +1,6 @@
 # Copiloto Fiscal MX 🇲🇽
 
-**Tu asistente para el SAT dentro de Claude Code.** Te explica tus trámites fiscales paso a paso, revisa tu cuenta del SAT contigo y te dice qué te toca hacer, sin que tengas que darle tus contraseñas.
+**Tu asistente para el SAT dentro de Claude Code y Codex.** Te explica tus trámites fiscales paso a paso, revisa tu cuenta del SAT contigo y te dice qué te toca hacer, sin que tengas que darle tus contraseñas.
 
 > **Aviso:** Copiloto Fiscal MX es un proyecto independiente. No está afiliado, avalado ni patrocinado por el Servicio de Administración Tributaria (SAT) ni por ninguna autoridad. Da orientación general, no asesoría fiscal profesional. Para decisiones importantes consulta a un contador.
 
@@ -42,17 +42,31 @@ Ver [`references/montos.md`](references/montos.md).
 
 ## Instalación
 
-Requiere [Claude Code](https://claude.com/claude-code).
+Funciona en [Claude Code](https://claude.com/claude-code) y en [Codex](https://github.com/openai/codex). Ambos usan el mismo formato de skill, así que una sola copia sirve para los dos.
+
+**Claude Code:**
 
 ```bash
 git clone https://github.com/ryxploit/copiloto-fiscal-mx.git ~/.claude/skills/tramites-sat-mexico
 ```
 
-Abre una sesión nueva de Claude Code y listo. Para revisar tu cuenta del SAT en el navegador necesitas además la extensión **Claude in Chrome**.
+**Codex:**
+
+```bash
+git clone https://github.com/ryxploit/copiloto-fiscal-mx.git ~/.agents/skills/tramites-sat-mexico
+```
+
+**Los dos:** clona en la carpeta de Claude Code y crea un enlace para Codex, así solo actualizas una copia.
+
+```bash
+ln -s ~/.claude/skills/tramites-sat-mexico ~/.agents/skills/tramites-sat-mexico
+```
+
+Abre una sesión nueva y listo. Para revisar tu cuenta del SAT en el navegador necesitas una herramienta de navegador: **Claude in Chrome** en Claude Code, o un MCP de navegador (por ejemplo Playwright) en Codex. Sin navegador, el copiloto te da los pasos para que tú los hagas.
 
 ## Cómo usarlo
 
-Escribe `/tramites-sat-mexico` o simplemente pregunta. Ejemplos:
+En Claude Code escribe `/tramites-sat-mexico`; en Codex, `$tramites-sat-mexico`. También puedes simplemente preguntar. Ejemplos:
 
 - *"¿Tengo que presentar la declaración anual si cambié de trabajo en agosto?"*
 - *"¿Cuánto puedo deducir de colegiaturas de secundaria?"*
@@ -71,6 +85,7 @@ Escribe `/tramites-sat-mexico` o simplemente pregunta. Ejemplos:
 
 ```
 SKILL.md                         Alcance, reglas generales y reglas de seguridad
+agents/openai.yaml               Nombre y descripción que muestra Codex
 references/
   montos.md                      Montos por ejercicio, con fuente y fecha
   personas-fisicas.md            Constancia, 32-D, llaves, Buzón, anual, devoluciones, deducciones
