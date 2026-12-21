@@ -1,8 +1,22 @@
 # tramites-sat-mexico
 
-Skill de Claude Code: asistente y contador virtual para trámites del SAT en México
-(constancias, 32-D, Buzón Tributario, facturas, devoluciones, deducciones, declaración anual y SAS).
+Skill de Claude Code para trámites del SAT de personas físicas en México y para revisar
+el portal del SAT en Chrome con el usuario iniciando sesión.
 
-Instalación: copiar esta carpeta a `~/.claude/skills/tramites-sat-mexico/`.
+## Estructura
+- `SKILL.md`: alcance, reglas generales y reglas de seguridad (S1–S10) para operar el portal.
+- `references/montos.md`: montos por ejercicio con fuente, fecha de verificación y estado.
+- `references/personas-fisicas.md`: constancia, 32-D, llaves, Buzón, declaración anual, devoluciones, deducciones.
+- `references/freelancer-resico.md`: honorarios, actividad empresarial, RESICO, avisos al RFC, CFDI.
+- `references/otros-temas.md`: arrendamiento, plataformas, inversiones, venta de bienes, extranjero, discrepancia, multas.
+- `references/sas.md`: Sociedad por Acciones Simplificada.
+- `references/portal-sat.md`: mapa del portal observado en vivo (puede cambiar).
 
-Montos verificados el 20-dic-2026; revisar cada año (UMA, tope SAS, RMF).
+## Instalación
+```bash
+git clone https://github.com/ryxploit/tramites-sat-mexico.git ~/.claude/skills/tramites-sat-mexico
+```
+
+## Mantenimiento
+Ver la sección "Mantenimiento" de `references/montos.md`: UMA en enero, RMF y tope SAS a fin de año,
+minisitio de la Declaración Anual en marzo–abril.
