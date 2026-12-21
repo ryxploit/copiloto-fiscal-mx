@@ -90,6 +90,10 @@ Las reglas fiscales cambian cada año. El calendario de actualización está en 
 
 ¿Encontraste un dato desactualizado o una pantalla del SAT que cambió? Abre un *issue* con la fuente oficial.
 
+## Licencia
+
+[MIT](LICENSE): puedes usar, copiar, modificar y distribuir este proyecto, incluso con fines comerciales, siempre que conserves el aviso de copyright y la licencia.
+
 ## Aviso legal
 
 La información se ofrece "tal cual", con fines de orientación general, y puede no estar actualizada para tu caso. Verifica siempre en [sat.gob.mx](https://www.sat.gob.mx) y en el [DOF](https://www.dof.gob.mx). Los autores no se hacen responsables por decisiones tomadas con base en esta herramienta.
